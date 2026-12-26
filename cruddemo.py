@@ -9,8 +9,8 @@ def get_connection():
         "DRIVER={ODBC Driver 18 for SQL Server};"
         "SERVER=localhost;"
         "DATABASE=EmployeeDB;"
-        "uid=human1;"
-        "pwd=GitHub@9871;"
+        "user id=human1;"
+        "password=GitHub@9871;"
         "Encrypt=yes;"
         "TrustServerCertificate=yes;"
     )
